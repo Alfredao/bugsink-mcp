@@ -4,6 +4,7 @@ import { issueTools } from "./issues.js";
 import { metaTools } from "./meta.js";
 import { projectTools } from "./projects.js";
 import { surveyTools } from "./survey.js";
+import { sweepTools } from "./sweep.js";
 
 /**
  * The one place a tool becomes reachable. A tool that is not in this array does
@@ -14,6 +15,7 @@ export const tools: AnyToolDefinition[] = [
   ...projectTools,
   ...surveyTools,
   ...issueTools,
+  ...sweepTools,
   ...eventTools,
 ];
 

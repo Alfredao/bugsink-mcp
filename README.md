@@ -74,6 +74,7 @@ error, because the agent cannot fix it by rephrasing the call.
 | `resolve_issue` | mark resolved |
 | `resolve_issue_next_release` | resolve in the next release |
 | `resolve_issue_latest_release` | resolve in the latest known release |
+| `sweep_stale_issues` | report, then (`apply: true`) plainly resolve, the open issues with no event in N days (default 30); a plain resolve reopens on the next event whatever its release |
 | `mute_issue` | mute indefinitely |
 | `mute_issue_for` | mute for a fixed period |
 | `mute_issue_until` | mute until a volume threshold |
